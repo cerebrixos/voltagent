@@ -1,7 +1,7 @@
 {
   "name": "@voltagent/server-elysia",
   "description": "Elysia server implementation for VoltAgent",
-  "version": "2.0.8",
+  "version": "2.0.9",
   "dependencies": {
     "@elysiajs/cors": "^1.2.2",
     "@elysiajs/swagger": "^1.2.4",
@@ -11,7 +11,7 @@
     "@voltagent/internal": "^1.0.2",
     "@voltagent/mcp-server": "^2.0.2",
     "@voltagent/resumable-streams": "^2.0.1",
-    "@voltagent/server-core": "^2.1.14",
+    "@voltagent/server-core": "^2.1.18",
     "elysia": "^1.1.29",
     "zod": "^3.25.76",
     "zod-to-json-schema": "^3.25.1"
